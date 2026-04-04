@@ -1,58 +1,43 @@
 # PASSO A PASSO PARA ENVIAR PROJETO PARA O GITHUB (VIA TERMINAL)
-
 # 1. Entrar na pasta do projeto
-
 cd caminho/do/seu/projeto
 
 # 2. Inicializar o repositório git
-
 git init
 
 # 3. Adicionar todos os arquivos
-
 git add .
 
 # 4. Criar o primeiro commit
-
 git commit -m "primeira versão do projeto"
 
 # 5. Conectar ao repositório do GitHub
-
 git remote add origin https://github.com/julliosfelix/ETC-concessionaria_rbac.git
 
 # 6. Definir branch principal
-
 git branch -M main
 
 # 7. Enviar arquivos para o GitHub
-
 git push -u origin main
 
 # -------------------------------
-
 # COMANDOS PARA ATUALIZAÇÃO
-
 # -------------------------------
 
 # Após alterações no projeto:
-
 git add .
 git commit -m "descrição da alteração"
 git push
 
 # -------------------------------
-
 # CASO DÊ ERRO DE REMOTE
-
 # -------------------------------
 
 git remote remove origin
 git remote add origin https://github.com/julliosfelix/ETC-concessionaria_rbac.git
 
 # -------------------------------
-
 # VERIFICAR STATUS
-
 # -------------------------------
 
 git status
