@@ -1,5 +1,7 @@
 # ETC - Concessionária RBAC
 
+> Índice documental: [DOCUMENTATION-INDEX.md](DOCUMENTATION-INDEX.md)
+
 Projeto didático desenvolvido para ensino de:
 
 * Banco de Dados
